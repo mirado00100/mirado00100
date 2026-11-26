@@ -1,6 +1,4 @@
-<!-- Put this in a public repository named exactly like your GitHub username: github.com/<username>/<username> -->
-
-# Hi, I'm <Your Name> 👋
+# Hi, I'm Mirado 👋
 
 **.NET & JavaScript developer · web, mobile, AI-assisted**
 *Développeur .NET & JavaScript · web, mobile, assisté par l'IA*
@@ -21,7 +19,8 @@ An appointment booking product for small businesses, built from independent, swa
 
 ## 📫 Contact
 - Portfolio: *coming soon*
-- LinkedIn: <link>
-- Email: <email>
+- [LinkedIn](https://www.linkedin.com/in/mirado-randria-aa368b168/)
+- [Leetcode]( https://leetcode.com/u/MiradoRandria/)
+- Email: miradorandriapro@gmail.com
 
 🇬🇧 English · 🇫🇷 Français
