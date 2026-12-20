@@ -17,7 +17,8 @@ I build reliable, tested and secure applications, from the API to the phone, for
 
 ## 📫 Contact
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mirado%20RANDRIA-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mirado-randria-aa368b168/)
-[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?logo=gmail&logoColor=white)](mailto:miradofranckyrandria@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-MiradoRandria-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/MiradoRandria/)
+[![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?logo=gmail&logoColor=white)](mailto:miradorandriapro@gmail.com)
 
 **Languages:**
 - 🇬🇧 English
