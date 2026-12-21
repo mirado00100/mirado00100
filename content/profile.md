@@ -86,9 +86,9 @@ fr: Playwright (web scraping), outils de workflow low-code
 
 ### AI-assisted development (Claude Code) | Développement assisté par l'IA (Claude Code)
 
-en: I define the design and acceptance criteria and record key decisions as ADRs. **Tests come first** (TDD), and Claude Code implements in small steps. Every change passes automated checks, an automated code and security review, and **my own review of the diff** before I commit it. CI runs the full test suite before anything reaches the main branch.
+en: I define the design and acceptance criteria and record key decisions as ADRs. **Tests come first** (TDD), and Claude Code implements in small steps. Every change passes automated checks, an automated code and security review, and **my own review of the diff** before I commit it. CI runs the full test suite before anything goes live.
 
-fr: Je définis la conception et les critères d'acceptation, et je consigne les décisions clés dans des ADR. **Les tests sont écrits en premier** (TDD), puis Claude Code implémente par petites étapes. Chaque changement passe des contrôles automatisés, une revue de code et de sécurité automatisée, puis **ma propre relecture du diff** avant que je le commite. La CI exécute toute la suite de tests avant toute fusion sur la branche principale.
+fr: Je définis la conception et les critères d'acceptation, et je consigne les décisions clés dans des ADR. **Les tests sont écrits en premier** (TDD), puis Claude Code implémente par petites étapes. Chaque changement passe des contrôles automatisés, une revue de code et de sécurité automatisée, puis **ma propre relecture du diff** avant que je le commite. La CI exécute toute la suite de tests avant toute mise en ligne.
 
 ## Experience | Expérience
 

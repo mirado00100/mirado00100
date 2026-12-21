@@ -22,7 +22,7 @@ Développeur full-stack .NET senior, 8 ans d'expérience dans la conception et l
 - **Tests :** xUnit, Cypress, Storybook
 - **CMS :** Sitecore 8 (Helix), Kentico 12 MVC, Contentful (headless)
 - **Automatisation :** Playwright (web scraping), outils de workflow low-code
-- **Développement assisté par l'IA (Claude Code) :** Je définis la conception et les critères d'acceptation, et je consigne les décisions clés dans des ADR. Les tests sont écrits en premier (TDD), puis Claude Code implémente par petites étapes. Chaque changement passe des contrôles automatisés, une revue de code et de sécurité automatisée, puis ma propre relecture du diff avant que je le commite. La CI exécute toute la suite de tests avant toute fusion sur la branche principale.
+- **Développement assisté par l'IA (Claude Code) :** Je définis la conception et les critères d'acceptation, et je consigne les décisions clés dans des ADR. Les tests sont écrits en premier (TDD), puis Claude Code implémente par petites étapes. Chaque changement passe des contrôles automatisés, une revue de code et de sécurité automatisée, puis ma propre relecture du diff avant que je le commite. La CI exécute toute la suite de tests avant toute mise en ligne.
 
 ## Expérience
 

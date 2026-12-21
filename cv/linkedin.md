@@ -15,7 +15,7 @@ Senior .NET Full-Stack Developer · C#, ASP.NET Core, Angular, React · Azure & 
 ```text
 Senior .NET full-stack developer with 8 years of experience building and maintaining business applications for French and international clients. Worked on the Procter & Gamble Pampers platform, used in 100+ countries, during its move to a headless architecture with .NET Core microservices and Next.js. Recent work on .NET 8 and Angular 18, including a completed upgrade from Angular 16. Strong on C#, SQL Server, Azure and Azure DevOps, with a test-first, AI-assisted workflow in which every change is reviewed before it ships.
 
-AI-assisted development (Claude Code): I define the design and acceptance criteria and record key decisions as ADRs. Tests come first (TDD), and Claude Code implements in small steps. Every change passes automated checks, an automated code and security review, and my own review of the diff before I commit it. CI runs the full test suite before anything reaches the main branch.
+AI-assisted development (Claude Code): I define the design and acceptance criteria and record key decisions as ADRs. Tests come first (TDD), and Claude Code implements in small steps. Every change passes automated checks, an automated code and security review, and my own review of the diff before I commit it. CI runs the full test suite before anything goes live.
 
 Antananarivo, Madagascar (UTC+3). Remote. Open to relocation.
 Languages: Malagasy (native), French (native), English (professional working proficiency, B1/B2).
