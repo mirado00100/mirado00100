@@ -25,4 +25,5 @@ while read -r _ commit _ _; do
     echo 'If the tests pass in your folder (node --test build/build.test.mjs), a change is not committed: see git status.' >&2
     stop "tests failed on commit $(git rev-parse --short "$commit")."
   fi
+  echo "Tests passed on commit $(git rev-parse --short "$commit")." >&2
 done
