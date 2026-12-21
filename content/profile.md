@@ -206,12 +206,12 @@ fr: Consultant pour des éditeurs de logiciels français et un courtier en assur
 - place: Madagascar
 - employment: Internship | Stage
 - linkedin title: Full-Stack Developer Intern – Vidy Varotra
-- linkedin skills: Java, PHP, Symfony, PostgreSQL, MySQL, Talend
+- linkedin skills: Java, PHP, Symfony, Oracle Database, MySQL, Talend
 
 - en: Redesigned the site and migrated it from PHP/Symfony to Java (in-house framework).
 - fr: Refonte du site et migration de PHP/Symfony vers Java (framework interne).
-- en: Migrated 1M+ ads from MySQL to PostgreSQL with Talend Open Studio.
-- fr: Migration de plus d'un million d'annonces de MySQL vers PostgreSQL avec Talend Open Studio.
+- en: Migrated 1M+ ads from MySQL to Oracle with Talend Open Studio.
+- fr: Migration de plus d'un million d'annonces de MySQL vers Oracle avec Talend Open Studio.
 
 ## Education | Formation
 

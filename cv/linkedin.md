@@ -107,10 +107,10 @@ Company: BICI · Internship · Jun – Oct 2018 · Madagascar
 ```text
 Vidy Varotra, online classifieds site
 • Redesigned the site and migrated it from PHP/Symfony to Java (in-house framework).
-• Migrated 1M+ ads from MySQL to PostgreSQL with Talend Open Studio.
+• Migrated 1M+ ads from MySQL to Oracle with Talend Open Studio.
 ```
 
-Skills: Java, PHP, Symfony, PostgreSQL, MySQL, Talend
+Skills: Java, PHP, Symfony, Oracle Database, MySQL, Talend
 
 ## Education
 

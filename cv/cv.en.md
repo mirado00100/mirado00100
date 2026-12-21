@@ -87,7 +87,7 @@ Jun 2018 – Feb 2021 · Madagascar and Mauritius
 **Vidy Varotra, online classifieds site** · Jun – Oct 2018 · Madagascar · Internship
 
 - Redesigned the site and migrated it from PHP/Symfony to Java (in-house framework).
-- Migrated 1M+ ads from MySQL to PostgreSQL with Talend Open Studio.
+- Migrated 1M+ ads from MySQL to Oracle with Talend Open Studio.
 
 ## Education
 

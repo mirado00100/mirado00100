@@ -87,7 +87,7 @@ Juin 2018 – février 2021 · Madagascar et Maurice
 **Vidy Varotra, site de petites annonces** · juin – octobre 2018 · Madagascar · Stage
 
 - Refonte du site et migration de PHP/Symfony vers Java (framework interne).
-- Migration de plus d'un million d'annonces de MySQL vers PostgreSQL avec Talend Open Studio.
+- Migration de plus d'un million d'annonces de MySQL vers Oracle avec Talend Open Studio.
 
 ## Formation
 
