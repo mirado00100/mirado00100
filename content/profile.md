@@ -144,8 +144,8 @@ fr: Consultant pour des éditeurs de logiciels français et un courtier en assur
 
 #### Internal tools | Outils internes
 
-- en: Maintained the company's book-lending application (Razor, .NET Core 6, PostgreSQL, Docker).
-- fr: Maintenance de l'application interne de prêt de livres (Razor, .NET Core 6, PostgreSQL, Docker).
+- en: Maintained the company's book-lending application (Razor, .NET 6, PostgreSQL, Docker).
+- fr: Maintenance de l'application interne de prêt de livres (Razor, .NET 6, PostgreSQL, Docker).
 
 ### BICI
 

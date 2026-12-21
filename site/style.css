@@ -116,7 +116,7 @@ section > .plain li + li { margin-top: .35rem; }
 /* Two A4 pages */
 @page { size: A4; margin: 11mm 13mm; }
 @media print {
-  :root { --gutter: 0; --aside: 41mm; --gap: 3mm; }
+  :root { --gutter: 0; --aside: 44mm; --gap: 3mm; }
   * { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   body { font-size: 8.4pt; line-height: 1.36; }
   .tools, .skip, .career ol { display: none; }

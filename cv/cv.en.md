@@ -59,7 +59,7 @@ Consultant for French software publishers and an insurance broker, in teams of 5
 
 **Internal tools**
 
-- Maintained the company's book-lending application (Razor, .NET Core 6, PostgreSQL, Docker).
+- Maintained the company's book-lending application (Razor, .NET 6, PostgreSQL, Docker).
 
 ### BICI – Software Engineer (consulting)
 

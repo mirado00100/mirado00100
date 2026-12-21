@@ -59,7 +59,7 @@ Consultant pour des éditeurs de logiciels français et un courtier en assurance
 
 **Outils internes**
 
-- Maintenance de l'application interne de prêt de livres (Razor, .NET Core 6, PostgreSQL, Docker).
+- Maintenance de l'application interne de prêt de livres (Razor, .NET 6, PostgreSQL, Docker).
 
 ### BICI – Ingénieur logiciel (conseil)
 

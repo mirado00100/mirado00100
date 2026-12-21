@@ -55,7 +55,7 @@ French insurance broker
 • Maintained and extended the contract-management application (C#, .NET Framework, SQL Server).
 
 Internal tools
-• Maintained the company's book-lending application (Razor, .NET Core 6, PostgreSQL, Docker).
+• Maintained the company's book-lending application (Razor, .NET 6, PostgreSQL, Docker).
 ```
 
 Skills: C#, .NET 8, ASP.NET Core, Angular, AngularJS, SQL Server, Microsoft Azure, Azure DevOps, Playwright, Elastic Stack (ELK), Power BI, NuGet
