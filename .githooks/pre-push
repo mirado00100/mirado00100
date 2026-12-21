@@ -1,0 +1,28 @@
+#!/bin/sh
+# Tests the commits about to be pushed, and cancels the push if a test fails.
+# It tests a copy of each commit, not the files in the folder, so forgetting to commit a file is caught too.
+#
+# Turn it on, once per copy of this repository:  git config core.hooksPath .githooks
+# Skip it for one push:                          git push --no-verify
+
+stop() { echo "Push cancelled: $1" >&2; exit 1; }
+
+command -v node >/dev/null || stop 'Node.js was not found, so the tests could not run.'
+tmp=$(mktemp -d) && tmp=$(cd "$tmp" && pwd -P) || stop 'could not create a temporary folder.'
+trap 'rm -rf "$tmp"' EXIT
+
+# Git sends one line per branch: <local name> <local commit> <remote name> <remote commit>
+while read -r _ commit _ _; do
+  case $commit in *[!0]*) ;; *) continue ;; esac   # only zeros: a branch is being deleted
+
+  copy=$tmp/$commit
+  mkdir -p "$copy"
+  git archive -o "$tmp/commit.tar" "$commit" && tar -xf "$tmp/commit.tar" -C "$copy" || stop "could not read commit $commit."
+  [ -f "$copy/build/build.test.mjs" ] || continue   # older than the tests
+
+  if ! node --test "$copy/build/build.test.mjs" >"$tmp/log" 2>&1 </dev/null; then
+    grep -E '^✖ .*ms\)$|^ *\[?[A-Za-z]*Error[ :]' "$tmp/log" | sed "s|$copy/||g; s/^ *//" | sort -u | cut -c1-200 >&2
+    echo 'If the tests pass in your folder (node --test build/build.test.mjs), a change is not committed: see git status.' >&2
+    stop "tests failed on commit $(git rev-parse --short "$commit")."
+  fi
+done
