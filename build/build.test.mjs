@@ -130,7 +130,7 @@ test('dates are optional outside Experience, and an end year covers the whole ye
 
 test('bold and links read well in every output', () => {
   const profile = parse(source(job('\n- en: Used **Go** at [ITU](https://itu.test).\n- fr: x\n')));
-  assert.match(render(profile, 'en', now), /<li>Used Go at <a href="https:\/\/itu\.test">ITU<\/a>\.<\/li>/);
+  assert.match(render(profile, 'en', now), /<li>Used Go at <a href="https:\/\/itu\.test" target="_blank" rel="noopener">ITU<\/a>\.<\/li>/);
   assert.match(linkedin(profile), /• Used Go at ITU \(https:\/\/itu\.test\)\./);
 });
 
@@ -163,8 +163,21 @@ test('timeline: labels name the employer, or independence in the page language',
 test('page: text is escaped, links keep their address, unsafe links are refused', () => {
   const page = (text) => render(parse(source(job(`\n- en: ${text}\n- fr: x\n`))), 'en', now);
   assert.match(page('P&G <script>'), /P&amp;G &lt;script&gt;/);
-  assert.match(page("It's [P&G's](https://x.test/?a=1&b='2')"), /It’s <a href="https:\/\/x\.test\/\?a=1&amp;b='2'">P&amp;G’s<\/a>/);
+  assert.match(page("It's [P&G's](https://x.test/?a=1&b='2')"), /It’s <a href="https:\/\/x\.test\/\?a=1&amp;b='2'" target="_blank" rel="noopener">P&amp;G’s<\/a>/);
   assert.throws(() => page('[y](javascript:alert)'), /link/i);
+});
+
+test('page: links to other sites open in a new tab, all others in the same one', () => {
+  const pages = [
+    ...LANGS.map((lang) => render(readSource(), lang, now)),
+    render(parse(source(job('\n- en: See [site](https://x.test) or [mail](mailto:a@x.test).\n- fr: x\n'))), 'en', now),
+  ];
+  for (const html of pages) {
+    const links = [...html.matchAll(/<a [^>]+>/g)].map((m) => m[0]);
+    const external = links.filter((a) => a.includes('href="https:'));
+    assert.ok(external.length > 0 && external.length < links.length);
+    for (const a of links) assert.equal(a.includes('target="_blank" rel="noopener"'), external.includes(a), a);
+  }
 });
 
 test('page: places that only take plain text show a link as its words', () => {
@@ -180,7 +193,7 @@ test('page: places that only take plain text show a link as its words', () => {
   }
   assert.match(html, /<g><title>Acme, /);
   assert.match(html, /<li style="[^"]*"><a href="#acme">[^<]+<\/a> <span>/);
-  assert.match(html, /<p>I build things at <a href="https:\/\/acme\.test\/x">Acme<\/a>\. Then more\.<\/p>/);
+  assert.match(html, /<p>I build things at <a href="https:\/\/acme\.test\/x" target="_blank" rel="noopener">Acme<\/a>\. Then more\.<\/p>/);
 });
 
 test('page: every stripe has a colour, however many jobs there are', () => {

@@ -33,13 +33,17 @@ const safeHref = (href) => {
   return escape(href);
 };
 
+// Links to other sites open in a new tab.
+const anchor = (href, html) =>
+  `<a href="${safeHref(href)}"${href.startsWith('https:') ? ' target="_blank" rel="noopener"' : ''}>${html}</a>`;
+
 // Escapes, then sets real apostrophes and French no-break spaces.
 const typeset = (s) => escape(s).replace(/'/g, '’').replace(/ ([:;?!»])/g, '\u00a0$1');
 
 // Typesets text (bold only matters to the README) and turns [text](url) into links, leaving the address itself untouched.
 const inline = (s) => unbold(s).split(/(\[[^\]]+\]\([^)]+\))/).map((part) => {
   const link = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
-  return link ? `<a href="${safeHref(link[2])}">${typeset(link[1])}</a>` : typeset(part);
+  return link ? anchor(link[2], typeset(link[1])) : typeset(part);
 }).join('');
 
 // For places that can't hold a link (page title, description, tooltips, labels): keeps only the link's words.
@@ -146,7 +150,7 @@ ${segments.length ? renderCloth(segments, ui, lang) : ''}
 <div class="when">${[cv.location, cv.workMode, cv.mobility].map((m) => `<p>${inline(m)}</p>`).join('')}</div>
 <div class="what"><h2 class="quiet">${inline(summary.title)}</h2>
 ${renderSection(summary, context)}
-<p class="contact"><a class="email" href="${safeHref(`mailto:${cv.email}`)}">${inline(cv.email)}</a> ${cv.links.map((l) => `<a href="${safeHref(l.href)}">${inline(l.text)}</a>`).join(' ')}</p></div>
+<p class="contact"><a class="email" href="${safeHref(`mailto:${cv.email}`)}">${inline(cv.email)}</a> ${cv.links.map((l) => anchor(l.href, inline(l.text))).join(' ')}</p></div>
 </section>
 ${sections.map((s) => `<section>
 <h2>${inline(s.title)}</h2>
