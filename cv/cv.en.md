@@ -65,14 +65,19 @@ Consultant for French software publishers and an insurance broker, in teams of 5
 
 Jun 2018 – Feb 2021 · Madagascar and Mauritius
 
-**Hangar Worldwide (formerly Proximity BBDO Indian Ocean), Procter & Gamble Pampers websites** · Aug 2019 – Feb 2021 · Mauritius
+**Hangar Worldwide (formerly Proximity BBDO Indian Ocean), Procter & Gamble Pampers websites** · Feb 2020 – Feb 2021 · Mauritius
 
 - Worked on a global platform used in 100+ countries, in a project of about 40 people split into teams of 5 to 10.
-- Built back-end modules on Sitecore 8 and .NET Framework 4.5.
 - Took part in moving the platform from a Sitecore monolith to a headless architecture: Contentful, Next.js with server-side rendering for SEO, and .NET Core 3.1 microservices.
 - Developed containerized microservices (Docker) following Sitecore Helix principles and Clean Architecture, and migrated data to the new platform.
 - Built React and TypeScript front-end components with Storybook and tested them end to end with Cypress. Unit-tested the .NET code with xUnit.
 - Used Azure DevOps for project management, and Azure for database migration and microservice deployment.
+
+**Proximity BBDO Indian Ocean, Procter & Gamble Pampers websites** · Aug 2019 – Jan 2020 · Mauritius
+
+- Worked on Procter & Gamble's global Pampers platform, in a project of about 20 people.
+- Built and configured Sitecore 8 modules for article, product and landing pages (C#, .NET Framework 4.5, Razor, JavaScript, SQL Server).
+- Diagnosed and fixed production bugs on the live Pampers websites.
 
 **MAKI Agency** · Jan – Jul 2019 · Antananarivo
 

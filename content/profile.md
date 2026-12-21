@@ -155,7 +155,7 @@ fr: Consultant pour des éditeurs de logiciels français et un courtier en assur
 
 #### Hangar Worldwide (formerly Proximity BBDO Indian Ocean), Procter & Gamble Pampers websites | Hangar Worldwide (anciennement Proximity BBDO Indian Ocean), sites Pampers de Procter & Gamble
 
-- dates: 2019-08 to 2021-02
+- dates: 2020-02 to 2021-02
 - place: Mauritius | Maurice
 - employment: Full-time | Temps plein
 - linkedin title: Full-Stack Developer – Procter & Gamble Pampers (Hangar Worldwide)
@@ -163,8 +163,6 @@ fr: Consultant pour des éditeurs de logiciels français et un courtier en assur
 
 - en: Worked on a global platform used in 100+ countries, in a project of about 40 people split into teams of 5 to 10.
 - fr: Travail sur une plateforme mondiale déployée dans plus de 100 pays, au sein d'un projet d'environ 40 personnes réparties en équipes de 5 à 10.
-- en: Built back-end modules on Sitecore 8 and .NET Framework 4.5.
-- fr: Développement de modules back-end sous Sitecore 8 et .NET Framework 4.5.
 - en: Took part in moving the platform from a Sitecore monolith to a headless architecture: Contentful, Next.js with server-side rendering for SEO, and .NET Core 3.1 microservices.
 - fr: Participation au passage d'un monolithe Sitecore à une architecture headless : Contentful, Next.js avec rendu côté serveur pour le SEO, microservices .NET Core 3.1.
 - en: Developed containerized microservices (Docker) following Sitecore Helix principles and Clean Architecture, and migrated data to the new platform.
@@ -173,6 +171,21 @@ fr: Consultant pour des éditeurs de logiciels français et un courtier en assur
 - fr: Développement de composants front-end React et TypeScript avec Storybook, testés de bout en bout avec Cypress. Tests unitaires du code .NET avec xUnit.
 - en: Used Azure DevOps for project management, and Azure for database migration and microservice deployment.
 - fr: Utilisation d'Azure DevOps pour la gestion de projet et d'Azure pour la migration des bases de données et le déploiement des microservices.
+
+#### Proximity BBDO Indian Ocean, Procter & Gamble Pampers websites | Proximity BBDO Indian Ocean, sites Pampers de Procter & Gamble
+
+- dates: 2019-08 to 2020-01
+- place: Mauritius | Maurice
+- employment: Full-time | Temps plein
+- linkedin title: Back-End Developer – Procter & Gamble Pampers (Proximity BBDO)
+- linkedin skills: C#, .NET Framework, Sitecore, SQL Server, Razor, JavaScript, Microsoft Azure, Azure DevOps
+
+- en: Worked on Procter & Gamble's global Pampers platform, in a project of about 20 people.
+- fr: Travail sur la plateforme mondiale Pampers de Procter & Gamble, au sein d'un projet d'environ 20 personnes.
+- en: Built and configured Sitecore 8 modules for article, product and landing pages (C#, .NET Framework 4.5, Razor, JavaScript, SQL Server).
+- fr: Développement et configuration de modules Sitecore 8 pour les pages articles, les pages produits et les landing pages (C#, .NET Framework 4.5, Razor, JavaScript, SQL Server).
+- en: Diagnosed and fixed production bugs on the live Pampers websites.
+- fr: Diagnostic et correction de bugs en production sur les sites Pampers en ligne.
 
 #### MAKI Agency
 

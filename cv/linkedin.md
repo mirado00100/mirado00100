@@ -62,12 +62,11 @@ Skills: C#, .NET 8, ASP.NET Core, Angular, AngularJS, SQL Server, Microsoft Azur
 
 ### 3. Full-Stack Developer – Procter & Gamble Pampers (Hangar Worldwide)
 
-Company: BICI · Full-time · Aug 2019 – Feb 2021 · Mauritius
+Company: BICI · Full-time · Feb 2020 – Feb 2021 · Mauritius
 
 ```text
 Hangar Worldwide (formerly Proximity BBDO Indian Ocean), Procter & Gamble Pampers websites
 • Worked on a global platform used in 100+ countries, in a project of about 40 people split into teams of 5 to 10.
-• Built back-end modules on Sitecore 8 and .NET Framework 4.5.
 • Took part in moving the platform from a Sitecore monolith to a headless architecture: Contentful, Next.js with server-side rendering for SEO, and .NET Core 3.1 microservices.
 • Developed containerized microservices (Docker) following Sitecore Helix principles and Clean Architecture, and migrated data to the new platform.
 • Built React and TypeScript front-end components with Storybook and tested them end to end with Cypress. Unit-tested the .NET code with xUnit.
@@ -76,7 +75,20 @@ Hangar Worldwide (formerly Proximity BBDO Indian Ocean), Procter & Gamble Pamper
 
 Skills: C#, .NET Core, Microservices, Next.js, React, TypeScript, Sitecore, Contentful, Docker, xUnit, Cypress, Azure DevOps
 
-### 4. Full-Stack Developer – MAKI Agency
+### 4. Back-End Developer – Procter & Gamble Pampers (Proximity BBDO)
+
+Company: BICI · Full-time · Aug 2019 – Jan 2020 · Mauritius
+
+```text
+Proximity BBDO Indian Ocean, Procter & Gamble Pampers websites
+• Worked on Procter & Gamble's global Pampers platform, in a project of about 20 people.
+• Built and configured Sitecore 8 modules for article, product and landing pages (C#, .NET Framework 4.5, Razor, JavaScript, SQL Server).
+• Diagnosed and fixed production bugs on the live Pampers websites.
+```
+
+Skills: C#, .NET Framework, Sitecore, SQL Server, Razor, JavaScript, Microsoft Azure, Azure DevOps
+
+### 5. Full-Stack Developer – MAKI Agency
 
 Company: BICI · Full-time · Jan – Jul 2019 · Antananarivo
 
@@ -88,7 +100,7 @@ MAKI Agency
 
 Skills: C#, ASP.NET MVC, Kentico, SQL Server, JavaScript
 
-### 5. Lead Developer – ATT digitalization
+### 6. Lead Developer – ATT digitalization
 
 Company: BICI · Full-time · Nov – Dec 2018 · Antananarivo
 
@@ -100,7 +112,7 @@ ATT (Agence des Transports Terrestres), Madagascar's land-transport authority
 
 Skills: Java, Oracle Database, Client communication
 
-### 6. Full-Stack Developer Intern – Vidy Varotra
+### 7. Full-Stack Developer Intern – Vidy Varotra
 
 Company: BICI · Internship · Jun – Oct 2018 · Madagascar
 

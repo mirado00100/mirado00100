@@ -65,14 +65,19 @@ Consultant pour des éditeurs de logiciels français et un courtier en assurance
 
 Juin 2018 – février 2021 · Madagascar et Maurice
 
-**Hangar Worldwide (anciennement Proximity BBDO Indian Ocean), sites Pampers de Procter & Gamble** · août 2019 – février 2021 · Maurice
+**Hangar Worldwide (anciennement Proximity BBDO Indian Ocean), sites Pampers de Procter & Gamble** · février 2020 – février 2021 · Maurice
 
 - Travail sur une plateforme mondiale déployée dans plus de 100 pays, au sein d'un projet d'environ 40 personnes réparties en équipes de 5 à 10.
-- Développement de modules back-end sous Sitecore 8 et .NET Framework 4.5.
 - Participation au passage d'un monolithe Sitecore à une architecture headless : Contentful, Next.js avec rendu côté serveur pour le SEO, microservices .NET Core 3.1.
 - Développement de microservices conteneurisés (Docker) selon les principes Sitecore Helix et la Clean Architecture, et migration des données vers la nouvelle plateforme.
 - Développement de composants front-end React et TypeScript avec Storybook, testés de bout en bout avec Cypress. Tests unitaires du code .NET avec xUnit.
 - Utilisation d'Azure DevOps pour la gestion de projet et d'Azure pour la migration des bases de données et le déploiement des microservices.
+
+**Proximity BBDO Indian Ocean, sites Pampers de Procter & Gamble** · août 2019 – janvier 2020 · Maurice
+
+- Travail sur la plateforme mondiale Pampers de Procter & Gamble, au sein d'un projet d'environ 20 personnes.
+- Développement et configuration de modules Sitecore 8 pour les pages articles, les pages produits et les landing pages (C#, .NET Framework 4.5, Razor, JavaScript, SQL Server).
+- Diagnostic et correction de bugs en production sur les sites Pampers en ligne.
 
 **MAKI Agency** · janvier – juillet 2019 · Antananarivo
 
