@@ -167,6 +167,22 @@ test('page: text is escaped, links keep their address, unsafe links are refused'
   assert.throws(() => page('[y](javascript:alert)'), /link/i);
 });
 
+test('page: places that only take plain text show a link as its words', () => {
+  const link = (words) => `[${words}](https://acme.test/x)`;
+  const text = source(job().replace(/^### .*$/m, `### ${link('Acme')}`))
+    .replace(/^- title: .*$/m, `- title: Dev at ${link('Acme')}`)
+    .replace('en: Hello.', `en: I build **things** at ${link('Acme')}. Then more.`);
+  const html = render(parse(text), 'en', now);
+  assert.match(html, /<title>[^<]*, Dev at Acme<\/title>/);
+  assert.match(html, /<meta property="og:title" content="[^"<]*, Dev at Acme">/);
+  for (const name of ['name="description"', 'property="og:description"']) {
+    assert.ok(html.includes(`<meta ${name} content="I build things at Acme.">`), name);
+  }
+  assert.match(html, /<g><title>Acme, /);
+  assert.match(html, /<li style="[^"]*"><a href="#acme">[^<]+<\/a> <span>/);
+  assert.match(html, /<p>I build things at <a href="https:\/\/acme\.test\/x">Acme<\/a>\. Then more\.<\/p>/);
+});
+
 test('page: every stripe has a colour, however many jobs there are', () => {
   const css = readFileSync(new URL('../site/style.css', import.meta.url), 'utf8');
   const jobs = Array.from({ length: 9 }, (_, i) => `### Firm${i}\n\n- role: Dev\n- dates: ${2010 + i}-01 to ${2010 + i}-12\n`).join('\n');

@@ -42,7 +42,11 @@ const inline = (s) => unbold(s).split(/(\[[^\]]+\]\([^)]+\))/).map((part) => {
   return link ? `<a href="${safeHref(link[2])}">${typeset(link[1])}</a>` : typeset(part);
 }).join('');
 
-const slug = (s) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+// For places that can't hold a link (page title, description, tooltips, labels): keeps only the link's words.
+const words = (s) => unbold(s).replace(/\[([^\]]+)\]\([^)]+\)/g, '$1');
+const plain = (s) => typeset(words(s));
+
+const slug = (s) => words(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').split('-').slice(0, 3).join('-');
 
 // site/style.css defines the stripe colours .s0 to .s5; further placements reuse them in order.
@@ -90,14 +94,14 @@ function renderCloth(segments, ui, lang) {
     const x = s.start - first;
     const threads = Array.from({ length: s.months }, (_, m) =>
       `<rect class="${(s.start + m) % 12 === 0 ? 'january' : 'thread'}" x="${x + m}" width="${(s.start + m) % 12 === 0 ? 0.34 : 0.12}" height="100"/>`);
-    return `<g><title>${inline(s.item.title)}, ${inline(capitalize(formatDates(s.item.dates, lang)))}</title><rect class="${colour(i)}" x="${x}" width="${s.months}" height="100"/>${threads.join('')}</g>`;
+    return `<g><title>${plain(s.item.title)}, ${plain(capitalize(formatDates(s.item.dates, lang)))}</title><rect class="${colour(i)}" x="${x}" width="${s.months}" height="100"/>${threads.join('')}</g>`;
   });
 
   // Each label runs from its job's start to the next job's start, on the same scale as the cloth.
   const jobs = [...new Set(segments.map((s) => s.job))]
     .map((job) => ({ job, start: segments.find((s) => s.job === job).start }));
   const labels = jobs.map(({ job, start }, i) =>
-    `<li style="--months:${(jobs[i + 1]?.start ?? end) - start}"><a href="#${slug(job.title)}">${inline(job.role ? job.title : ui.independent)}</a> <span>${Math.floor(start / 12)}</span></li>`);
+    `<li style="--months:${(jobs[i + 1]?.start ?? end) - start}"><a href="#${slug(job.title)}">${plain(job.role ? job.title : ui.independent)}</a> <span>${Math.floor(start / 12)}</span></li>`);
 
   return `<nav class="career" aria-label="${ui.career}">
 <svg class="cloth" viewBox="0 0 ${total} 100" preserveAspectRatio="none" aria-hidden="true">${bands.join('')}</svg>
@@ -112,17 +116,17 @@ export function render(profile, lang, now = new Date()) {
   const context = { lang, stripes: segments.map((s) => s.item), jobs: sectionOf(cv, 'Experience').blocks };
   const summary = sectionOf(cv, 'Summary');
   const sections = cv.sections.filter((s) => s !== summary);
-  const description = summary.blocks[0].text.split('. ')[0].replace(/\.$/, '');
+  const description = words(summary.blocks[0].text).split('. ')[0].replace(/\.$/, '');
 
   return `<!DOCTYPE html>
 <html lang="${lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${inline(cv.name)}, ${inline(cv.title)}</title>
-<meta name="description" content="${inline(description)}.">
-<meta property="og:title" content="${inline(cv.name)}, ${inline(cv.title)}">
-<meta property="og:description" content="${inline(description)}.">
+<title>${plain(cv.name)}, ${plain(cv.title)}</title>
+<meta name="description" content="${plain(description)}.">
+<meta property="og:title" content="${plain(cv.name)}, ${plain(cv.title)}">
+<meta property="og:description" content="${plain(description)}.">
 <meta property="og:type" content="profile">
 <link rel="alternate" hreflang="${ui.other}" href="${ui.otherPath}">
 <link rel="icon" href="${ui.root}favicon.svg" type="image/svg+xml">
